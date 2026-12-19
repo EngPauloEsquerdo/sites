@@ -53,7 +53,7 @@ window.SITES = [
     nicho: "Barbearia",
     tipo: "Modelo",
     link: "https://mangueira-barber-modelo.netlify.app",
-    capa: "img/mangueira-barber.jpg",
+    capa: "img/mangueira-barber-2.jpg",
     fundo: "#1C1917",
     foto: true
   },
