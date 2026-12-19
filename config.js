@@ -43,9 +43,10 @@ window.SITES = [
     nome: "Torque Norte Auto Center",
     nicho: "Oficina mecânica",
     tipo: "Modelo",
-    link: "",
-    capa: "img/02-torque-norte.png",
-    fundo: "#111827"
+    link: "https://torque-norte-modelo.netlify.app",
+    capa: "img/torque-norte.jpg",
+    fundo: "#111827",
+    foto: true
   },
   {
     nome: "Mangueira Barber Club",
