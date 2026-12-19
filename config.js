@@ -25,7 +25,7 @@ window.SITES = [
     nome: "Esquerdo Refrigeração",
     nicho: "Ar-condicionado · Belém",
     tipo: "Projeto",
-    link: "https://esquerdorefrigeracao.usefluxai.com.br/",
+    link: "https://esquerdo-refrigeracao.netlify.app",
     capa: "img/esquerdo.jpg",
     fundo: "#0b1220",
     foto: true
@@ -34,9 +34,10 @@ window.SITES = [
     nome: "Ipê Odonto",
     nicho: "Clínica odontológica",
     tipo: "Modelo",
-    link: "",
-    capa: "img/01-ipe-odonto.png",
-    fundo: "#0F2A3D"
+    link: "https://ipe-odonto-modelo.netlify.app",
+    capa: "img/ipe-odonto.jpg",
+    fundo: "#0F2A3D",
+    foto: true
   },
   {
     nome: "Torque Norte Auto Center",
