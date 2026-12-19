@@ -61,16 +61,18 @@ window.SITES = [
     nome: "Vila Pet",
     nicho: "Veterinária e pet shop",
     tipo: "Modelo",
-    link: "",
-    capa: "img/04-vila-pet.png",
-    fundo: "#3B1F5C"
+    link: "https://vila-pet-modelo.netlify.app",
+    capa: "img/vila-pet.jpg",
+    fundo: "#FF6BAA",
+    foto: true
   },
   {
     nome: "Prisma Contabilidade",
     nicho: "Escritório de contabilidade",
     tipo: "Modelo",
-    link: "",
-    capa: "img/05-prisma-contabil.png",
-    fundo: "#0F172A"
+    link: "https://prisma-contabilidade-modelo.netlify.app",
+    capa: "img/prisma-contabil.jpg",
+    fundo: "#0B0B0B",
+    foto: true
   }
 ];
