@@ -52,9 +52,10 @@ window.SITES = [
     nome: "Mangueira Barber Club",
     nicho: "Barbearia",
     tipo: "Modelo",
-    link: "",
-    capa: "img/03-mangueira-barber.png",
-    fundo: "#1C1917"
+    link: "https://mangueira-barber-modelo.netlify.app",
+    capa: "img/mangueira-barber.jpg",
+    fundo: "#1C1917",
+    foto: true
   },
   {
     nome: "Vila Pet",
