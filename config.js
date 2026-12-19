@@ -1,0 +1,73 @@
+/* ============================================================
+   CONFIGURAÇÃO DO PORTFÓLIO — edite só este arquivo
+   ============================================================ */
+
+window.CONFIG = {
+  // WhatsApp com DDI + DDD, só números
+  whatsapp: "5591993616275",
+
+  // @ do Instagram, sem o @
+  instagram: "_pauloesquerdo",
+
+  // Mensagem que já vem escrita quando a pessoa clica no botão
+  mensagem: "Olá, Paulo! Vi seu portfólio e quero um site para o meu negócio."
+};
+
+/* ------------------------------------------------------------
+   TRABALHOS — um item por card, na ordem da grade.
+   tipo:  "Projeto" (cliente real) ou "Modelo" (demonstração)
+   link:  endereço do site publicado; deixe "" para mostrar "Em breve"
+   capa:  imagem dentro da pasta img/
+   fundo: cor atrás da capa (usada nas logos)
+   ------------------------------------------------------------ */
+window.SITES = [
+  {
+    nome: "Esquerdo Refrigeração",
+    nicho: "Ar-condicionado · Belém",
+    tipo: "Projeto",
+    link: "https://esquerdorefrigeracao.usefluxai.com.br/",
+    capa: "img/esquerdo.jpg",
+    fundo: "#0b1220",
+    foto: true
+  },
+  {
+    nome: "Ipê Odonto",
+    nicho: "Clínica odontológica",
+    tipo: "Modelo",
+    link: "",
+    capa: "img/01-ipe-odonto.png",
+    fundo: "#0F2A3D"
+  },
+  {
+    nome: "Torque Norte Auto Center",
+    nicho: "Oficina mecânica",
+    tipo: "Modelo",
+    link: "",
+    capa: "img/02-torque-norte.png",
+    fundo: "#111827"
+  },
+  {
+    nome: "Mangueira Barber Club",
+    nicho: "Barbearia",
+    tipo: "Modelo",
+    link: "",
+    capa: "img/03-mangueira-barber.png",
+    fundo: "#1C1917"
+  },
+  {
+    nome: "Vila Pet",
+    nicho: "Veterinária e pet shop",
+    tipo: "Modelo",
+    link: "",
+    capa: "img/04-vila-pet.png",
+    fundo: "#3B1F5C"
+  },
+  {
+    nome: "Prisma Contabilidade",
+    nicho: "Escritório de contabilidade",
+    tipo: "Modelo",
+    link: "",
+    capa: "img/05-prisma-contabil.png",
+    fundo: "#0F172A"
+  }
+];
